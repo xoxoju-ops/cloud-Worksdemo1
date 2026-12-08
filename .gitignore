@@ -1,4 +1,5 @@
 _shots/
 _src/
 *.py
-_src*.html
+_banner-src.html
+assets/banners@2x/
