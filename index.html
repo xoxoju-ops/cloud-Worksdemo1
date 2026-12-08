@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>楽天ショップ向け 商品ページ・LP／バナー制作サンプル｜Juna</title>
+<meta name="description" content="楽天市場の商品ページ形式で制作したLPと、商品バナーセットの試作サンプル。構成意図と制作範囲をまとめています。">
+<link rel="stylesheet" href="assets/site.css">
+<style>
+body{background:#f6f2ea;color:#1b1815}
+.wrap{width:min(1120px,calc(100% - 44px));margin:0 auto}
+
+/* top */
+.topbar{border-bottom:1px solid rgba(27,24,21,.12)}
+.topbar-in{display:flex;align-items:center;justify-content:space-between;gap:16px;height:68px}
+.brand{display:flex;align-items:baseline;gap:9px}
+.brand b{font-size:14px;letter-spacing:.16em;font-weight:700}
+.brand i{font-style:normal;font-size:9px;letter-spacing:.22em;color:#8d8579}
+.topbar nav{display:flex;gap:22px;font-size:11.5px;color:#5d564c}
+.topbar nav a:hover{color:#14555c}
+
+/* hero */
+.hero{padding:clamp(40px,6vw,84px) 0 clamp(30px,4vw,54px)}
+.hero .eyebrow{color:#14555c}
+.hero h1{font-size:clamp(26px,4.4vw,48px);line-height:1.5;letter-spacing:.01em;margin-top:18px;max-width:22em}
+.hero h1 em{font-style:normal;color:#14555c}
+.hero .sub{margin-top:20px;font-size:12.5px;line-height:2.1;color:#5d564c;max-width:44em}
+.hero-meta{display:flex;flex-wrap:wrap;gap:10px 26px;margin-top:26px;font-size:10.5px;letter-spacing:.08em;color:#8d8579}
+.hero-meta span{display:inline-flex;align-items:center;gap:7px}
+.hero-meta span::before{content:"";width:5px;height:5px;border-radius:50%;background:#c9a86a}
+
+/* cards */
+.cards{display:grid;grid-template-columns:1fr 1fr;gap:clamp(14px,2.4vw,26px);padding-bottom:clamp(30px,5vw,60px)}
+.card{background:#fff;border:1px solid rgba(27,24,21,.1);border-radius:6px;overflow:hidden;display:flex;flex-direction:column;transition:transform .3s ease,box-shadow .3s ease}
+.card:hover{transform:translateY(-3px);box-shadow:0 18px 40px rgba(27,24,21,.1)}
+.card-img{aspect-ratio:16/11;overflow:hidden;background:#efeae1;position:relative}
+.card-img img{width:100%;height:100%;object-fit:cover;object-position:50% 42%}
+.card-img span{position:absolute;left:0;top:0;background:rgba(27,24,21,.86);color:#fff;font-size:9px;letter-spacing:.18em;padding:6px 10px}
+.card-body{padding:clamp(16px,2vw,26px);display:flex;flex-direction:column;flex:1}
+.card-body em{font-style:normal;font-size:9.5px;letter-spacing:.2em;color:#14555c;font-weight:700}
+.card-body h2{font-size:clamp(16px,1.7vw,20px);margin-top:9px;line-height:1.6;letter-spacing:.01em}
+.card-body p{font-size:11.5px;line-height:1.95;color:#5d564c;margin-top:11px;flex:1}
+.card-tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:14px}
+.card-tags span{font-size:9.5px;letter-spacing:.06em;border:1px solid #ded6c9;color:#5d564c;border-radius:2px;padding:3px 7px}
+.card-link{display:inline-flex;align-items:center;gap:8px;margin-top:18px;font-size:11.5px;font-weight:700;color:#14555c;letter-spacing:.06em}
+.card-link::after{content:"→"}
+
+/* sections */
+.sec{padding:clamp(44px,6vw,86px) 0;border-top:1px solid rgba(27,24,21,.12)}
+.sec h2.t{font-size:clamp(20px,2.6vw,29px);line-height:1.6;margin-top:14px;letter-spacing:.02em}
+.sec .lead{font-size:12.5px;line-height:2.1;color:#5d564c;margin-top:16px;max-width:46em}
+
+.aims{display:grid;grid-template-columns:repeat(2,1fr);gap:clamp(14px,2.4vw,30px);margin-top:34px}
+.aim{background:#fff;border:1px solid rgba(27,24,21,.1);border-radius:5px;padding:clamp(18px,2.4vw,28px)}
+.aim .no{font-size:10px;letter-spacing:.2em;color:#a29a8e;font-weight:700}
+.aim h3{font-size:14.5px;margin-top:10px;line-height:1.6}
+.aim p{font-size:11.5px;line-height:1.95;color:#5d564c;margin-top:9px}
+.aim p b{color:#14555c;background:linear-gradient(transparent 62%,rgba(20,85,92,.14) 62%);font-weight:700}
+
+.scope{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(14px,2.4vw,26px);margin-top:30px}
+.scope div{border-top:2px solid #1b1815;padding-top:14px}
+.scope b{display:block;font-size:12.5px;letter-spacing:.04em}
+.scope ul{margin-top:9px}
+.scope li{font-size:11px;line-height:1.95;color:#5d564c;padding-left:13px;position:relative}
+.scope li::before{content:"";position:absolute;left:0;top:.85em;width:4px;height:4px;border-radius:50%;background:#c9a86a}
+
+/* profile */
+.prof{display:grid;grid-template-columns:1fr 1.35fr;gap:clamp(20px,4vw,54px);align-items:start;margin-top:30px}
+.prof .n{font-size:15px;letter-spacing:.1em;font-weight:700}
+.prof .r{font-size:10.5px;letter-spacing:.14em;color:#8d8579;margin-top:6px}
+.prof p{font-size:12px;line-height:2.1;color:#5d564c}
+.prof p+p{margin-top:12px}
+
+.foot{border-top:1px solid rgba(27,24,21,.12);padding:30px 0 44px;font-size:10px;line-height:1.9;color:#8d8579}
+.foot p+p{margin-top:8px}
+
+@media(max-width:860px){
+  .cards{grid-template-columns:1fr}
+  .aims{grid-template-columns:1fr}
+  .scope{grid-template-columns:1fr;gap:20px}
+  .prof{grid-template-columns:1fr;gap:14px}
+}
+@media(max-width:420px){
+  .wrap{width:calc(100% - 28px)}
+  .topbar nav{display:none}
+  .hero h1{font-size:25px}
+}
+</style>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="wrap topbar-in">
+    <a class="brand" href="index.html"><b>JUNA</b><i>WEB DESIGN</i></a>
+    <nav>
+      <a href="#aim">構成の狙い</a>
+      <a href="#scope">対応範囲</a>
+      <a href="#profile">プロフィール</a>
+    </nav>
+  </div>
+</div>
+
+<header class="hero wrap">
+  <span class="eyebrow">SAMPLE WORK / EC DESIGN</span>
+  <h1>楽天ショップの商品ページ・LP／バナー制作<br><em>提案用サンプル</em>のご案内</h1>
+  <p class="sub">楽天市場の商品ページ形式のLPと、商品バナーセットを制作しました。単にきれいに見せるのではなく、商品ページで迷わせない情報設計と、購入ボタンまでの導線を意識して組んでいます。スマートフォン（320px幅〜）までレイアウトを確認済みです。</p>
+  <div class="hero-meta">
+    <span>架空の商品による試作</span>
+    <span>HTML / CSS 実装</span>
+    <span>PC・スマートフォン対応</span>
+  </div>
+</header>
+
+<main class="wrap">
+  <div class="cards">
+    <a class="card" href="lp-shower.html">
+      <div class="card-img"><span>SAMPLE 01</span><img src="assets/img/hero-1600.jpg" alt="商品ページLPのサンプル"></div>
+      <div class="card-body">
+        <em>PRODUCT PAGE / LP</em>
+        <h2>楽天の商品ページ形式で作る、<br>美容家電の商品LP</h2>
+        <p>商品画像・価格・レビュー・カートといった購買UIと、その下の商品説明LP（悩み→特長→比較→レビュー→FAQ→購入）をひとつのページとして構成しました。楽天で売れる商品ページの型を、ブランドの空気感を保ったまま使える形にしています。</p>
+        <div class="card-tags"><span>商品ページ</span><span>LP構成</span><span>レスポンシブ</span><span>購入導線</span></div>
+        <span class="card-link">ページを見る</span>
+      </div>
+    </a>
+    <a class="card" href="banner.html">
+      <div class="card-img"><span>SAMPLE 02</span><img src="assets/img/product-main.jpg" alt="バナーセットのサンプル"></div>
+      <div class="card-body">
+        <em>BANNER SET</em>
+        <h2>商品画像・セールバナー・<br>広告バナー 6サイズ</h2>
+        <p>商品画像（700×700／400×400）、ショップバナー（970×500）、セールバナー（728×90／300×250）、広告用（1200×628）を実寸で制作しました。訴求の異なる同じ商品を、サイズごとに読みやすい文字量へ組み直しています。</p>
+        <div class="card-tags"><span>商品画像</span><span>バナー</span><span>実寸書き出し</span><span>文字設計</span></div>
+        <span class="card-link">バナーを見る</span>
+      </div>
+    </a>
+  </div>
+
+  <section class="sec" id="aim">
+    <span class="eyebrow">DESIGN INTENT</span>
+    <h2 class="t">このサンプルで見ていただきたい、4つの狙い</h2>
+    <p class="lead">商品ページは「きれいさ」より、買う人が迷わず進めるかで数字が変わります。今回の試作では、その4点を設計に落とし込みました。</p>
+    <div class="aims">
+      <div class="aim">
+        <span class="no">01</span>
+        <h3>最初の3秒で、何の商品か分かる</h3>
+        <p>ファーストビューに商品名・ベネフィット・価格・レビューを同じ画面に置き、スクロールせずに判断できるようにしました。<b>離脱の一番多い最初の画面</b>を優先しています。</p>
+      </div>
+      <div class="aim">
+        <span class="no">02</span>
+        <h3>不安を、先回りして消す</h3>
+        <p>「本当に付くの？」「水圧は？」といった購入前の不安をFAQと比較表で受け止め、返品・保証を最後の一押しに配置しました。<b>購入直前の迷い</b>を減らす構成です。</p>
+      </div>
+      <div class="aim">
+        <span class="no">03</span>
+        <h3>数字で語れる根拠を添える</h3>
+        <p>「節水48%」「年間約15,000円」は、計算条件を注記として明記しました。<b>根拠の見える数値</b>は、レビューの信頼とCVRの両方に効きます。</p>
+      </div>
+      <div class="aim">
+        <span class="no">04</span>
+        <h3>スマートフォンで読み切れる</h3>
+        <p>楽天の購入の8割以上はスマートフォン経由です。320〜390px幅で文字が潰れず、比較表も横スクロールで崩れないよう組みました。画面下には常時見える購入ボタンを置いています。</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="scope">
+    <span class="eyebrow">SCOPE</span>
+    <h2 class="t">対応できる範囲・納品形式</h2>
+    <p class="lead">商品画像の切り抜き・レタッチから、商品ページ用LPのデザイン、バナー制作、HTML/CSSでの実装まで一貫して対応できます。支給いただいた商品写真を活かしながら、競合と並んだときに見つけてもらいやすい見せ方を提案します。</p>
+    <div class="scope">
+      <div>
+        <b>デザイン</b>
+        <ul>
+          <li>商品ページ・LP構成設計</li>
+          <li>商品画像の切り抜き／背景処理</li>
+          <li>商品説明用の図解・比較表</li>
+          <li>バナー・サムネイル</li>
+        </ul>
+      </div>
+      <div>
+        <b>実装・入稿</b>
+        <ul>
+          <li>HTML / CSS コーディング</li>
+          <li>楽天RMSの商品説明欄に貼れる形</li>
+          <li>スマートフォン最適化</li>
+          <li>画像サイズ・容量の最適化</li>
+        </ul>
+      </div>
+      <div>
+        <b>改善</b>
+        <ul>
+          <li>アクセス解析の数値確認</li>
+          <li>A/Bテスト用の画像パターン作成</li>
+          <li>クリック率・CVRの改善提案</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="profile">
+    <span class="eyebrow">PROFILE</span>
+    <h2 class="t">制作について</h2>
+    <div class="prof">
+      <div>
+        <p class="n">Juna</p>
+        <p class="r">WEB DESIGN / LP・BANNER</p>
+      </div>
+      <div>
+        <p>アパレル小売のバイヤーとして、店頭で「何が売れて、なぜ売れないのか」を数字とお客様の反応から見てきました。その経験を活かし、いまは商品ページ・LP・バナーの制作を行っています。</p>
+        <p>デザインからHTML/CSSの実装まで自分で行うため、<b>「ここを変えると数字が動く」という単位で提案できます</b>。写真の選定、余白、文字の強弱、価格とボタンの位置まで、買う人の目線で組み立てます。</p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <p>※ 本サイトは提案用の試作サンプルです。掲載している商品・ショップ名・価格・レビュー・数値はすべて架空のもので、実在の商品・店舗とは関係ありません。画像は Pexels のフリー素材を使用しています。</p>
+    <p>© 2026 Juna / Sample design for proposal.</p>
+  </div>
+</footer>
+
+</body>
+</html>

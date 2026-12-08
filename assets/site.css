@@ -1,0 +1,45 @@
+/* ===== Shared base: 試作サンプル共通 ===== */
+@font-face{
+  font-family:'KJ';
+  src:url('fonts/kj-sans.woff2') format('woff2');
+  font-weight:100 900;
+  font-style:normal;
+  font-display:swap;
+}
+:root{
+  --ink:#1b1815;
+  --ink-2:#3d382f;
+  --soft:#5d564c;
+  --mute:#8d8579;
+  --line:#e6e0d7;
+  --cream:#f6f2ea;
+  --cream-2:#faf8f5;
+  --teal:#14555c;
+  --gold:#c9a86a;
+  --red:#9d1b1b;
+  --font:'KJ','Noto Sans JP',-apple-system,'Hiragino Kaku Gothic ProN','Yu Gothic','YuGothic',Meiryo,sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%}
+body{
+  font-family:var(--font);
+  color:var(--ink);
+  background:#fff;
+  line-height:1.8;
+  letter-spacing:.02em;
+  -webkit-font-smoothing:antialiased;
+  text-rendering:optimizeLegibility;
+}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit;text-decoration:none}
+button{font-family:inherit}
+h1,h2,h3,h4{font-weight:700;line-height:1.6}
+ul,ol{list-style:none}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:10px;
+  font-size:10px;letter-spacing:.24em;font-weight:700;
+  text-transform:uppercase;color:var(--teal);
+}
+.eyebrow::before{content:"";width:24px;height:1px;background:currentColor;opacity:.6}
+.stars{display:inline-flex;gap:2px}
+.stars svg{display:block}

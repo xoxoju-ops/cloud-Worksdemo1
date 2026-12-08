@@ -1,0 +1,646 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>【楽天1位】マイクロバブル シャワーヘッド MELLEA メレア｜節水48% 3段階モード 5秒で取付｜くらし美 -KURASHIBI-（試作サンプル）</title>
+<meta name="description" content="マイクロバブルで、うるおいを洗う。節水48%・3段階モード・工具いらずの5秒取り付け。楽天市場の商品ページ形式で制作した提案用サンプルです。">
+<link rel="stylesheet" href="assets/site.css">
+<style>
+/* ---------- 商品ページ（楽天フォーマット） ---------- */
+body{background:#f4f1ec}
+
+.pg-head{position:sticky;top:0;z-index:80;background:#fff;border-bottom:1px solid #e3ddd4}
+.pg-head-in{width:min(1260px,calc(100% - 40px));margin:0 auto;display:flex;align-items:center;gap:clamp(14px,2.4vw,38px);height:64px}
+.shop-logo{display:flex;align-items:baseline;gap:7px;flex:none}
+.shop-logo b{font-size:clamp(15px,2vw,19px);font-weight:700;letter-spacing:.12em}
+.shop-logo i{font-size:9px;font-style:normal;letter-spacing:.22em;color:#8d8579}
+.pg-nav{display:flex;gap:clamp(12px,2vw,26px);font-size:11.5px;letter-spacing:.06em;color:#5d564c;margin-left:auto}
+.pg-nav a:hover{color:#1b1815}
+.pg-cart{display:flex;align-items:center;gap:6px;font-size:11.5px;color:#5d564c;border:1px solid #ddd6cc;border-radius:3px;padding:7px 12px;white-space:nowrap}
+.pg-cart b{font-weight:700;color:#9d1b1b}
+
+.crumb{width:min(1260px,calc(100% - 40px));margin:14px auto 0;font-size:10.5px;color:#8d8579;letter-spacing:.03em}
+.crumb span{margin:0 7px;color:#c6bdb0}
+
+/* 商品情報ブロック */
+.item{width:min(1260px,calc(100% - 40px));margin:10px auto 0;background:#fff;border:1px solid #e6e0d7;border-radius:4px;padding:clamp(16px,2.4vw,34px)}
+.item-grid{display:grid;grid-template-columns:minmax(0,1.02fr) minmax(0,1fr);gap:clamp(20px,3.4vw,52px)}
+
+.gal-main{position:relative;aspect-ratio:1/1;background:#faf8f5;border:1px solid #ece6dd;border-radius:3px;overflow:hidden}
+.gal-main img{width:100%;height:100%;object-fit:cover}
+.gal-flag{position:absolute;left:0;top:0;background:#1b1815;color:#fff;font-size:9.5px;letter-spacing:.18em;padding:6px 11px 6px 10px}
+.gal-thumbs{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-top:8px}
+.gal-thumb{aspect-ratio:1/1;border:1px solid #ece6dd;border-radius:2px;overflow:hidden;background:#faf8f5;cursor:pointer;opacity:.72;transition:opacity .2s}
+.gal-thumb.on,.gal-thumb:hover{opacity:1;border-color:#1b1815}
+.gal-thumb img{width:100%;height:100%;object-fit:cover}
+
+.gal-note{margin-top:10px;font-size:9.5px;line-height:1.7;color:#9a9287}
+
+/* 右カラム */
+.item-title{font-size:clamp(15px,1.35vw,17.5px);font-weight:700;line-height:1.7;letter-spacing:.01em}
+.item-kw{font-size:10px;color:#a29a8e;line-height:1.8;margin-top:5px}
+
+.rate{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-top:14px;padding-bottom:14px;border-bottom:1px solid #eee8df}
+.stars{display:inline-flex;gap:2px}
+.stars svg{width:15px;height:15px;display:block}
+.rate b{font-size:15px;font-weight:700}
+.rate a{font-size:11px;color:#7a6f2a;text-decoration:underline}
+
+.price-box{margin-top:16px}
+.price-sub{display:flex;align-items:center;gap:9px;font-size:11px;color:#8d8579}
+.price-sub s{text-decoration:line-through}
+.off{background:#f0e6c9;color:#7c5c00;font-size:10px;font-weight:700;padding:2px 6px;letter-spacing:.06em}
+.price{display:flex;align-items:baseline;gap:6px;margin-top:4px}
+.price b{font-size:clamp(30px,4vw,40px);font-weight:700;letter-spacing:-.02em;line-height:1.05;font-feature-settings:"pnum" 1}
+.price span{font-size:12px;color:#5d564c}
+.price-meta{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
+.tag{font-size:10px;letter-spacing:.06em;padding:3px 7px;border-radius:2px;font-weight:700}
+.tag.free{background:#9d1b1b;color:#fff}
+.tag.asu{background:#fff;color:#9d1b1b;border:1px solid #d9b6b6}
+.tag.pt{background:#fdf3d6;color:#7c5c00}
+.tag.stock{background:#eef2ee;color:#3f6350}
+
+.opt{margin-top:18px}
+.opt-lab{font-size:11px;letter-spacing:.1em;color:#5d564c;display:flex;gap:8px;align-items:center}
+.opt-lab b{font-size:12.5px;color:#1b1815;letter-spacing:0}
+.swatches{display:flex;gap:8px;margin-top:9px;flex-wrap:wrap}
+.sw{display:flex;align-items:center;gap:8px;border:1px solid #ddd6cc;border-radius:3px;padding:7px 11px 7px 8px;font-size:11px;cursor:pointer;background:#fff}
+.sw.on{border-color:#1b1815;box-shadow:inset 0 0 0 1px #1b1815}
+.sw i{width:18px;height:18px;border-radius:50%;display:block;border:1px solid rgba(0,0,0,.14)}
+.sw.silver i{background:linear-gradient(150deg,#f2f4f6 0%,#b9bfc4 45%,#eef1f3 70%,#a9b0b6 100%)}
+.sw.black i{background:linear-gradient(150deg,#4a4a4c,#17181a 60%,#3a3a3d)}
+.sw.gold i{background:linear-gradient(150deg,#f4e6c6,#c9a86a 55%,#f5ead0)}
+
+.qty-row{display:flex;align-items:center;gap:10px;margin-top:16px;font-size:11.5px;color:#5d564c}
+.qty{display:flex;align-items:center;border:1px solid #ddd6cc;border-radius:3px;overflow:hidden}
+.qty button{width:30px;height:32px;border:0;background:#faf8f5;font-size:15px;color:#5d564c;cursor:pointer}
+.qty span{width:36px;text-align:center;font-size:12.5px;font-weight:700}
+
+.buy{margin-top:18px;display:grid;gap:8px}
+.btn-buy{display:flex;align-items:center;justify-content:center;gap:8px;background:#9d1b1b;color:#fff;font-size:14px;font-weight:700;letter-spacing:.06em;padding:16px;border-radius:3px;border:1px solid #8a1616}
+.btn-buy:hover{background:#8a1616}
+.btn-cart{display:flex;align-items:center;justify-content:center;gap:8px;background:#fff;color:#9d1b1b;font-size:13px;font-weight:700;letter-spacing:.06em;padding:14px;border-radius:3px;border:1px solid #9d1b1b}
+
+.shipbox{margin-top:16px;border:1px solid #eee8df;border-radius:3px;font-size:11px;color:#5d564c}
+.shipbox div{display:flex;gap:10px;padding:9px 12px;border-bottom:1px solid #f3eee6;line-height:1.6}
+.shipbox div:last-child{border-bottom:0}
+.shipbox dt{flex:none;width:74px;color:#a29a8e;letter-spacing:.04em}
+.gift{margin-top:12px;background:#faf8f5;border-left:2px solid #c9a86a;padding:11px 14px;font-size:11px;line-height:1.8;color:#5d564c}
+.gift b{color:#1b1815}
+
+/* ---------- 商品説明 LP ---------- */
+.lp{background:#fff;margin-top:18px}
+.fv{position:relative;background:#f6f2ea;display:grid;grid-template-columns:1fr 1fr;align-items:stretch;overflow:hidden}
+.fv-copy{padding:clamp(38px,5.6vw,90px) clamp(22px,4vw,64px);display:flex;flex-direction:column;justify-content:center;position:relative;z-index:2}
+.fv-copy .eyebrow{margin-bottom:18px}
+.fv h2{margin:0;font-size:clamp(27px,3.6vw,47px);line-height:1.5;font-weight:700;letter-spacing:.02em}
+.fv h2 em{font-style:normal;white-space:nowrap;background:linear-gradient(transparent 64%,rgba(20,85,92,.15) 64%)}
+.fv p{margin-top:20px;font-size:clamp(12px,1.1vw,13.5px);line-height:2.1;color:#5d564c;max-width:30em}
+.fv-stats{display:flex;gap:clamp(14px,2vw,30px);margin-top:30px;flex-wrap:wrap}
+.fv-stats div{border-top:1px solid rgba(27,24,21,.18);padding-top:10px;min-width:80px}
+.fv-stats b{display:block;font-size:clamp(20px,2.4vw,27px);font-weight:700;letter-spacing:-.01em;line-height:1.2}
+.fv-stats b small{font-size:11px;font-weight:600;margin-left:2px}
+.fv-stats span{font-size:9.5px;letter-spacing:.1em;color:#8d8579}
+.fv-img{position:relative;min-height:340px}
+.fv-img img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:62% 30%}
+.fv-img::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(246,242,234,.9) 0%,rgba(246,242,234,0) 26%)}
+
+.sec{padding:clamp(44px,5.6vw,88px) clamp(20px,4vw,56px);width:100%}
+.sec-in{width:min(1040px,100%);margin:0 auto}
+.sec.cream{background:#f8f5f0}
+.sec.ink{background:#1b1815;color:#f2ede4}
+.sec h3.lead-h{font-size:clamp(21px,2.6vw,31px);line-height:1.65;font-weight:700;letter-spacing:.02em;margin-top:14px}
+.sec h3.lead-h em{font-style:normal;color:#14555c}
+.sec.ink h3.lead-h em{color:#8fc3c6}
+.sec .desc{margin-top:16px;font-size:12.5px;line-height:2.1;color:#5d564c}
+.sec.ink .desc{color:#c4bcae}
+
+/* 悩み */
+.worries{display:grid;grid-template-columns:repeat(4,1fr);gap:clamp(10px,1.6vw,20px);margin-top:38px}
+.worry{background:#fff;border:1px solid #eae4da;border-radius:4px;padding:clamp(16px,2vw,26px)}
+.worry svg{width:26px;height:26px;stroke:#14555c;fill:none;stroke-width:1.3;margin-bottom:14px}
+.worry b{display:block;font-size:12.5px;font-weight:700;line-height:1.7}
+.worry p{font-size:11px;line-height:1.9;color:#7a7266;margin-top:7px}
+
+/* 特長 */
+.feat{display:grid;grid-template-columns:1fr 1fr;gap:clamp(24px,4vw,64px);align-items:center;margin-top:44px}
+.feat+.feat{margin-top:clamp(46px,6vw,86px)}
+.feat-img{border-radius:4px;overflow:hidden;aspect-ratio:4/3;background:#eee}
+.feat-img img{width:100%;height:100%;object-fit:cover}
+.feat-no{font-size:10px;letter-spacing:.24em;color:#a29a8e;font-weight:700}
+.feat h4{font-size:clamp(18px,2.1vw,25px);font-weight:700;line-height:1.6;margin-top:9px;letter-spacing:.02em}
+.feat p{font-size:12.5px;line-height:2.1;color:#5d564c;margin-top:14px}
+
+/* 泡比較 */
+.bubbles{display:flex;align-items:flex-end;gap:clamp(14px,3vw,40px);margin-top:34px;background:#fff;border:1px solid #eae4da;border-radius:4px;padding:clamp(18px,3vw,34px);flex-wrap:wrap}
+.bub{text-align:center;flex:1 1 90px}
+.bub i{display:block;margin:0 auto 12px;border-radius:50%;background:radial-gradient(circle at 34% 30%,#eaf6f7 0%,#b9dfe2 45%,#6fb3b8 100%);box-shadow:inset 0 -2px 6px rgba(20,85,92,.18)}
+.bub.s i{width:26px;height:26px}
+.bub.m i{width:52px;height:52px}
+.bub.l i{width:96px;height:96px}
+.bub b{display:block;font-size:11.5px;font-weight:700}
+.bub span{display:block;font-size:10px;color:#8d8579;margin-top:3px}
+
+/* 節水 */
+.save{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(10px,2vw,20px);margin-top:32px}
+.save div{background:#fff;border-radius:4px;padding:clamp(16px,2.2vw,26px);border:1px solid #eae4da}
+.save b{display:block;font-size:clamp(24px,3vw,34px);font-weight:700;color:#14555c;line-height:1.1;letter-spacing:-.02em}
+.save b small{font-size:11px;font-weight:600;margin-left:2px}
+.save span{display:block;font-size:10.5px;color:#7a7266;margin-top:8px;line-height:1.7}
+
+/* 3ステップ */
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(10px,2vw,18px);margin-top:34px;counter-reset:st}
+.step{background:#fff;border:1px solid #eae4da;border-radius:4px;padding:clamp(16px,2.2vw,26px);position:relative}
+.step::before{counter-increment:st;content:"STEP " counter(st);font-size:9.5px;letter-spacing:.2em;color:#a29a8e;font-weight:700}
+.step b{display:block;font-size:13px;font-weight:700;margin-top:10px;line-height:1.6}
+.step p{font-size:11px;line-height:1.9;color:#7a7266;margin-top:7px}
+.step svg{width:100%;height:56px;margin-top:14px;stroke:#14555c;fill:none;stroke-width:1.2}
+
+/* modes */
+.modes{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(10px,2vw,18px);margin-top:32px}
+.mode{border:1px solid rgba(242,237,228,.22);border-radius:4px;padding:clamp(16px,2.2vw,26px);background:rgba(255,255,255,.03)}
+.mode .m-no{font-size:9.5px;letter-spacing:.22em;color:#8fc3c6;font-weight:700}
+.mode b{display:block;font-size:15px;margin-top:10px;font-weight:700;letter-spacing:.04em}
+.mode p{font-size:11px;line-height:1.9;color:#b5ada0;margin-top:8px}
+
+/* 箇条書き */
+.pts{margin-top:18px;border-top:1px solid rgba(27,24,21,.1)}
+.pts li{position:relative;padding:10px 0 10px 18px;font-size:11.5px;line-height:1.75;color:#3d382f;border-bottom:1px solid rgba(27,24,21,.07)}
+.pts li::before{content:"";position:absolute;left:0;top:1.05em;width:5px;height:5px;border-radius:50%;background:#c9a86a}
+
+/* 声 */
+.voices{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(10px,1.8vw,18px);margin-top:34px}
+.voice{background:#fff;border:1px solid #eae4da;border-radius:4px;padding:clamp(16px,2vw,24px);display:flex;flex-direction:column}
+.voice .v-top{display:flex;align-items:center;gap:8px;font-size:10px;color:#8d8579}
+.voice .v-top .stars svg{width:11px;height:11px}
+.voice p{font-size:11.5px;line-height:1.95;color:#3d382f;margin:12px 0 14px;flex:1}
+.voice .v-meta{font-size:10px;color:#a29a8e;border-top:1px solid #f0eae1;padding-top:10px}
+
+/* 比較表 */
+.cmp{width:100%;border-collapse:collapse;margin-top:30px;font-size:11.5px}
+.cmp th,.cmp td{padding:13px 10px;text-align:center;border-bottom:1px solid #eae4da;line-height:1.6}
+.cmp th{font-size:10px;letter-spacing:.06em;color:#8d8579;font-weight:700;border-bottom:1px solid #d9d2c6}
+.cmp th.hl{color:#14555c}
+.cmp td:first-child,.cmp th:first-child{text-align:left}
+.cmp .own{background:#f1f7f7;font-weight:700;color:#14555c}
+.cmp .no{color:#b3a99a}
+.cmp .yes{color:#14555c;font-weight:700}
+
+/* spec */
+.spec{width:100%;border-collapse:collapse;margin-top:26px;font-size:12px}
+.spec th,.spec td{padding:13px 12px;border-bottom:1px solid #eae4da;text-align:left;vertical-align:top;line-height:1.8}
+.spec th{width:31%;color:#7a7266;font-weight:400;background:#faf8f5;letter-spacing:.04em}
+
+/* faq */
+.faq{margin-top:26px;border-top:1px solid #eae4da}
+.faq details{border-bottom:1px solid #eae4da}
+.faq summary{display:flex;gap:14px;padding:18px 4px;font-size:12.5px;font-weight:700;cursor:pointer;list-style:none;letter-spacing:.02em}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary span{flex:none;color:#14555c;font-size:11px;letter-spacing:.1em;padding-top:2px}
+.faq summary::after{content:"＋";margin-left:auto;color:#a29a8e;font-weight:400}
+.faq details[open] summary::after{content:"－"}
+.faq p{font-size:11.5px;line-height:2;color:#5d564c;padding:0 4px 20px 34px}
+
+/* 安心 */
+.trust{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(10px,2vw,18px);margin-top:30px}
+.trust div{border:1px solid rgba(242,237,228,.22);border-radius:4px;padding:20px 22px}
+.trust b{display:block;font-size:13px;letter-spacing:.04em}
+.trust span{display:block;font-size:11px;line-height:1.85;color:#b5ada0;margin-top:8px}
+
+/* 最終CTA */
+.final{background:#f6f2ea;text-align:center;padding:clamp(48px,7vw,92px) 20px}
+.final h3{font-size:clamp(20px,2.6vw,30px);font-weight:700;line-height:1.6}
+.final p{font-size:12px;color:#5d564c;margin-top:14px;line-height:1.9}
+.final .price{margin-top:22px;justify-content:center}
+.final .btn-buy{max-width:340px;margin:18px auto 0;padding:17px}
+.note{font-size:9.5px;color:#a29a8e;line-height:1.8;max-width:640px;margin:20px auto 0;text-align:left}
+
+/* 試作バー */
+.sample-bar{background:#1b1815;color:#cfc7b9;font-size:10px;letter-spacing:.16em;text-align:center;padding:8px 14px;line-height:1.5}
+.sample-bar .off-m{display:inline}
+.sample-bar a{color:#fff;text-decoration:underline}
+
+/* SP固定CTA */
+.sp-cta{display:none}
+
+@media(max-width:1000px){
+  .item-grid{grid-template-columns:1fr}
+  .fv{grid-template-columns:1fr}
+  .fv-img{min-height:0;aspect-ratio:4/3;order:-1}
+  .fv-img::after{background:linear-gradient(180deg,rgba(246,242,234,0) 60%,rgba(246,242,234,.55) 100%)}
+  .worries{grid-template-columns:repeat(2,1fr)}
+  .feat{grid-template-columns:1fr;gap:22px}
+  .feat.rev .feat-img{order:-1}
+  .voices,.modes,.trust,.save,.steps{grid-template-columns:1fr}
+  .feat-img{aspect-ratio:16/10}
+}
+@media(max-width:680px){
+  .pg-nav{display:none}
+  .gal-thumbs{grid-template-columns:repeat(4,1fr)}
+  .price b{font-size:30px}
+  .bv-price{font-size:22px}
+  .cmp{font-size:10.5px}
+  .cmp th,.cmp td{padding:10px 6px}
+  .spec{font-size:11px}
+  .spec th{width:36%}
+  body{padding-bottom:64px}
+  .sp-cta{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:90;background:#fff;border-top:1px solid #e3ddd4;padding:8px 10px;gap:10px;align-items:center;box-shadow:0 -4px 16px rgba(0,0,0,.06)}
+  .sp-cta .bv{line-height:1.2;flex:1;min-width:0}
+  .sp-cta .bv b{font-size:19px;font-weight:700;letter-spacing:-.02em}
+  .sp-cta .bv span{display:block;font-size:9px;color:#8d8579;margin-top:2px}
+  .sp-cta .btn-buy{flex:none;padding:13px 18px;font-size:12.5px;margin:0}
+}
+@media(max-width:520px){
+  .sample-bar .off-m{display:none}
+  .sample-bar{font-size:9px;letter-spacing:.14em;padding:7px 10px}
+}
+@media(max-width:400px){
+  .pg-head-in{width:calc(100% - 28px);height:58px}
+  .item,.crumb{width:calc(100% - 24px)}
+  .fv-copy{padding:34px 20px 40px}
+  .fv-stats{gap:12px}
+  .fv-stats div{min-width:66px}
+  .sec{padding-left:16px;padding-right:16px}
+  .worries{gap:8px}
+  .voice p{font-size:11px}
+  .price b{font-size:27px}
+}
+</style>
+</head>
+<body>
+<div class="sample-bar">PROPOSAL SAMPLE<span class="off-m">｜架空の商品・ショップによる試作デザイン</span>　<a href="index.html">一覧へ戻る</a></div>
+
+<header class="pg-head">
+  <div class="pg-head-in">
+    <a class="shop-logo" href="index.html"><b>くらし美</b><i>KURASHIBI</i></a>
+    <nav class="pg-nav">
+      <a href="#lp">商品について</a>
+      <a href="#reviews">お客様の声</a>
+      <a href="#spec">商品仕様</a>
+      <a href="#faq">よくある質問</a>
+    </nav>
+    <a class="pg-cart" href="#buy">カート <b>1</b></a>
+  </div>
+</header>
+
+<p class="crumb"><a href="index.html">くらし美</a><span>›</span>シャワーヘッド<span>›</span>MELLEA マイクロバブル シャワーヘッド</p>
+
+<!-- ========== 商品情報 ========== -->
+<section class="item">
+  <div class="item-grid">
+    <div class="gal">
+      <div class="gal-main">
+        <img src="assets/img/product-main.jpg" alt="MELLEA マイクロバブル シャワーヘッド クロームシルバー">
+        <span class="gal-flag">RAKUTEN 1位</span>
+      </div>
+      <div class="gal-thumbs">
+        <div class="gal-thumb on"><img src="assets/img/product-main.jpg" alt="商品画像1"></div>
+        <div class="gal-thumb"><img src="assets/img/water-detail.jpg" alt="マイクロバブルの拡大"></div>
+        <div class="gal-thumb"><img src="assets/img/hand-shower.jpg" alt="使用イメージ"></div>
+        <div class="gal-thumb"><img src="assets/img/bath-scene.jpg" alt="浴室での設置イメージ"></div>
+      </div>
+      <p class="gal-note">※ 試作サンプルのため、商品画像はフリー素材を使用しています。実案件では支給画像を元に切り抜き・色調整を行います。</p>
+    </div>
+
+    <div class="item-info">
+      <h1 class="item-title">【楽天1位】マイクロバブル シャワーヘッド MELLEA メレア 節水 48% 増圧 美容 シャワー ヘッド 3段階モード マイクロナノバブル 塩素除去 アダプター4種 5秒で取付 1年保証</h1>
+      <p class="item-kw">シャワーヘッド 節水 美容 マイクロバブル 増圧 アダプター 取付簡単 日本企画 ギフト 父の日 母の日</p>
+
+      <div class="rate">
+        <span class="stars">
+          <svg viewBox="0 0 20 20" fill="#c9a86a"><path d="M10 1.6l2.6 5.3 5.8.8-4.2 4.1 1 5.8L10 14.9 4.8 17.6l1-5.8L1.6 7.7l5.8-.8z"/></svg>
+          <svg viewBox="0 0 20 20" fill="#c9a86a"><path d="M10 1.6l2.6 5.3 5.8.8-4.2 4.1 1 5.8L10 14.9 4.8 17.6l1-5.8L1.6 7.7l5.8-.8z"/></svg>
+          <svg viewBox="0 0 20 20" fill="#c9a86a"><path d="M10 1.6l2.6 5.3 5.8.8-4.2 4.1 1 5.8L10 14.9 4.8 17.6l1-5.8L1.6 7.7l5.8-.8z"/></svg>
+          <svg viewBox="0 0 20 20" fill="#c9a86a"><path d="M10 1.6l2.6 5.3 5.8.8-4.2 4.1 1 5.8L10 14.9 4.8 17.6l1-5.8L1.6 7.7l5.8-.8z"/></svg>
+          <svg viewBox="0 0 20 20"><defs><linearGradient id="hg"><stop offset="55%" stop-color="#c9a86a"/><stop offset="55%" stop-color="#e2d9c8"/></linearGradient></defs><path fill="url(#hg)" d="M10 1.6l2.6 5.3 5.8.8-4.2 4.1 1 5.8L10 14.9 4.8 17.6l1-5.8L1.6 7.7l5.8-.8z"/></svg>
+        </span>
+        <b>4.62</b>
+        <a href="#reviews">レビュー 318件</a>
+      </div>
+
+      <div class="price-box">
+        <p class="price-sub">参考価格 <s>¥8,800</s> <span class="off">33%OFF</span></p>
+        <p class="price"><b>5,980</b><span>円（税込）</span></p>
+        <div class="price-meta">
+          <span class="tag free">送料無料</span>
+          <span class="tag asu">あす楽 対応</span>
+          <span class="tag pt">ポイント10倍</span>
+          <span class="tag stock">在庫あり</span>
+        </div>
+      </div>
+
+      <div class="opt">
+        <p class="opt-lab">カラー <b>クロームシルバー</b></p>
+        <div class="swatches">
+          <span class="sw silver on"><i></i>シルバー</span>
+          <span class="sw black"><i></i>ブラック</span>
+          <span class="sw gold"><i></i>ゴールド</span>
+        </div>
+      </div>
+
+      <div class="qty-row">
+        <span>数量</span>
+        <span class="qty"><button type="button" aria-label="減らす">−</button><span>1</span><button type="button" aria-label="増やす">＋</button></span>
+        <span>（在庫 残りわずか）</span>
+      </div>
+
+      <div class="buy" id="buy">
+        <a class="btn-buy" href="#buy">購入に進む</a>
+        <a class="btn-cart" href="#buy">カートに入れる</a>
+      </div>
+
+      <dl class="shipbox">
+        <div><dt>配送</dt><dd>13時までのご注文で当日出荷（土日祝を除く）／送料無料</dd></div>
+        <div><dt>支払い</dt><dd>クレジットカード・コンビニ・銀行振込・後払いに対応</dd></div>
+        <div><dt>返品</dt><dd>30日間の返品保証／1年間の製品保証</dd></div>
+      </dl>
+
+      <p class="gift"><b>レビュー投稿で保証を1年延長。</b>ご使用後、写真付きレビューをご投稿いただいた方に、通常1年の製品保証を2年に延長します。</p>
+    </div>
+  </div>
+</section>
+
+<!-- ========== 商品説明 ========== -->
+<div class="lp" id="lp">
+
+  <!-- FV -->
+  <section class="fv">
+    <div class="fv-copy">
+      <span class="eyebrow">MELLEA / MICRO BUBBLE SHOWER</span>
+      <h2>洗うだけで、<br><em>うるおう</em>髪と肌へ。</h2>
+      <p>直径10μm以下のマイクロバブルが、毛穴の奥の皮脂と汚れをかき出し、うるおいは残したまま流します。3段階モード、工具いらずの5秒取り付け。毎日のシャワーが、ホームケアの時間に変わります。</p>
+      <div class="fv-stats">
+        <div><b>48<small>%</small></b><span>節水率</span></div>
+        <div><b>10<small>μm</small></b><span>泡の粒径</span></div>
+        <div><b>210<small>g</small></b><span>本体重量</span></div>
+      </div>
+    </div>
+    <div class="fv-img"><img src="assets/img/hero-1600.jpg" alt="マイクロバブルのシャワー"></div>
+  </section>
+
+  <!-- 悩み -->
+  <section class="sec cream">
+    <div class="sec-in">
+      <span class="eyebrow">BEFORE</span>
+      <h3 class="lead-h">そのシャワー、<br>乾燥の原因かもしれません。</h3>
+      <p class="desc">水道水に含まれる塩素と、泡が粗いシャワーの水圧。毎日15分浴びるだけで、髪と肌のうるおいは少しずつ流れていきます。</p>
+      <div class="worries">
+        <div class="worry">
+          <svg viewBox="0 0 24 24"><path d="M4 15c2-6 6-9 8-9s6 3 8 9"/><path d="M7 20v-4M12 20v-1M17 20v-4"/></svg>
+          <b>洗い上がりに肌がつっぱる</b>
+          <p>水温と水圧で皮脂まで落としすぎ、洗った直後から乾燥がはじまる。</p>
+        </div>
+        <div class="worry">
+          <svg viewBox="0 0 24 24"><path d="M5 14c0-4 3-7 7-7s7 3 7 7c0 3-3 5-7 5s-7-2-7-5z"/><path d="M8 21c1-2 3-3 4-3s3 1 4 3"/></svg>
+          <b>髪のパサつき・広がり</b>
+          <p>摩擦と乾燥でキューティクルが傷み、ドライヤー後もまとまらない。</p>
+        </div>
+        <div class="worry">
+          <svg viewBox="0 0 24 24"><path d="M3 17h18"/><path d="M6 17c0-3 1-6 3-8h6c2 2 3 5 3 8"/><path d="M12 5V3"/></svg>
+          <b>水圧が弱くて物足りない</b>
+          <p>節水タイプに替えたら水が細くなり、結局時間が長くなってしまう。</p>
+        </div>
+        <div class="worry">
+          <svg viewBox="0 0 24 24"><path d="M4 16l4-4 3 3 5-6 4 4"/><path d="M4 20h16"/></svg>
+          <b>水道代が地味に気になる</b>
+          <p>シャワーは家族全員で1日100L以上。年間で見ると無視できない金額に。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 特長01 -->
+  <section class="sec">
+    <div class="sec-in">
+      <div class="feat">
+        <div class="feat-img"><img src="assets/img/water-detail.jpg" alt="マイクロバブルの水流"></div>
+        <div>
+          <span class="feat-no">FEATURE 01</span>
+          <h4>直径10μmの泡が、<br>毛穴の奥の汚れをかき出す。</h4>
+          <p>マイクロバブルは、通常のシャワーの泡の1/100以下のサイズ。水に溶け込んだ微細な泡が皮脂を包み込み、表面の摩擦に頼らず汚れを浮かせます。同じ洗浄力なら、こする回数は少ないほど髪と肌にやさしくなります。</p>
+        </div>
+      </div>
+      <div class="bubbles">
+        <div class="bub l"><i></i><b>一般的なシャワー</b><span>約 1,000μm</span></div>
+        <div class="bub m"><i></i><b>ウルトラファインバブル</b><span>約 100μm</span></div>
+        <div class="bub s"><i></i><b>MELLEA</b><span>10μm以下</span></div>
+      </div>
+      <p class="note">※ 泡の大きさはイメージ図です。粒径は当社自社測定による代表値であり、使用環境により異なります。</p>
+    </div>
+  </section>
+
+  <!-- 特長02 -->
+  <section class="sec ink">
+    <div class="sec-in">
+      <span class="eyebrow">FEATURE 02</span>
+      <h3 class="lead-h">気持ちよさはそのままに、<br><em>水量は48%減。</em></h3>
+      <p class="desc">約300の散水孔で水流を細かく分散させることで、手に当たる水圧を保ちながら使う水の量を減らしました。4人家族なら、年間の水道代で約15,000円の差に。</p>
+      <div class="save">
+        <div><b>12.0 → 6.3<small>L/分</small></b><span>従来品との1分あたりの放水量比較（当社調べ）</span></div>
+        <div><b>約15,000<small>円/年</small></b><span>2人・1日15分使用時の水道代の節約額（試算）</span></div>
+        <div><b>年間 62,000<small>L</small></b><span>節水できる水量。ドラム缶約170本分に相当</span></div>
+      </div>
+      <p class="note">※ 1分あたり6.3L、従来品12.0L、1日15分・2名利用・365日で試算。水道料金は1Lあたり0.24円（東京都水道局の従量単価を参考にした概算）として算出しています。</p>
+    </div>
+  </section>
+
+  <!-- 特長03 -->
+  <section class="sec">
+    <div class="sec-in">
+      <span class="eyebrow">FEATURE 03</span>
+      <h3 class="lead-h">工具いらず。<br>いま付いているヘッドと交換するだけ。</h3>
+      <div class="steps">
+        <div class="step">
+          <b>もとのヘッドを外す</b>
+          <p>ヘッドを左に回して外します。固い場合は手袋を使うと簡単です。</p>
+          <svg viewBox="0 0 100 40"><path d="M30 30 L30 12"/><circle cx="50" cy="20" r="11"/><path d="M44 20h12M50 14v12"/></svg>
+        </div>
+        <div class="step">
+          <b>アダプターを選ぶ</b>
+          <p>付属のアダプター4種から、お使いのシャワーホースに合うものを差し込みます。</p>
+          <svg viewBox="0 0 100 40"><rect x="26" y="14" width="14" height="12" rx="2"/><rect x="44" y="16" width="12" height="8" rx="2"/><rect x="60" y="18" width="12" height="4" rx="1"/></svg>
+        </div>
+        <div class="step">
+          <b>右に回して固定</b>
+          <p>手で回してしっかり固定。最後に水を出して、漏れがないか確認します。</p>
+          <svg viewBox="0 0 100 40"><path d="M38 12a12 12 0 0 1 20 8"/><path d="M56 14l4 6-7 1"/><circle cx="50" cy="28" r="6"/></svg>
+        </div>
+      </div>
+      <p class="note">※ 一部のメーカー（KVK・MYM・TOTO など）の特殊な形状にはアダプターが必要です。ご不明な場合はお問い合わせください。</p>
+    </div>
+  </section>
+
+  <!-- モード -->
+  <section class="sec ink">
+    <div class="sec-in">
+      <span class="eyebrow">3 MODES</span>
+      <h3 class="lead-h">その日の髪と肌に、<br>ちょうどいい水を。</h3>
+      <div class="modes">
+        <div class="mode"><span class="m-no">MODE 01</span><b>レイン</b><p>細かな泡を含んだやわらかい水流。洗顔や、子どもの入浴にも。</p></div>
+        <div class="mode"><span class="m-no">MODE 02</span><b>ミスト</b><p>霧のような水で、頭皮と髪をやさしく洗う。地肌のべたつきが気になる日に。</p></div>
+        <div class="mode"><span class="m-no">MODE 03</span><b>ジェット</b><p>水圧を高めたマッサージ水流。肩まわりや頭皮をほぐしたいときに。</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- シーン -->
+  <section class="sec cream">
+    <div class="sec-in">
+      <div class="feat">
+        <div>
+          <span class="feat-no">SCENE</span>
+          <h4>髪のツヤも、<br>素肌のうるおいも、<br>毎日のシャワーから。</h4>
+          <p>コンディショナーを流す時間、顔を洗う10秒。変えるのはヘッドだけなのに、洗い上がりの手ざわりが変わります。</p>
+          <ul class="pts">
+            <li>浴室に馴染むクロームと、3色から選べるカラー</li>
+            <li>フラットな散水板で、水垢掃除がしやすい</li>
+            <li>家族それぞれの好みに合わせて、モードを切り替え</li>
+          </ul>
+        </div>
+        <div class="feat-img"><img src="assets/img/hair-shine.jpg" alt="シャワー後の髪"></div>
+      </div>
+      <div class="feat rev">
+        <div class="feat-img"><img src="assets/img/hand-shower.jpg" alt="手元に当たる水"></div>
+        <div>
+          <span class="feat-no">DETAIL</span>
+          <h4>手のひらに当てても、<br>痛くない水圧。</h4>
+          <p>散水板の孔を小さく、数を増やすことで、1点に集中しない水流をつくりました。顔にかけても刺激が少なく、お子さまの髪を洗うときも安心です。</p>
+          <ul class="pts">
+            <li>手のひらに当てても痛くない、やわらかい水</li>
+            <li>37℃前後のお湯でも、水道代を抑えられる</li>
+            <li>塩素を除去するカートリッジを内蔵</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 声 -->
+  <section class="sec" id="reviews">
+    <div class="sec-in">
+      <span class="eyebrow">REVIEWS 4.62 / 318件</span>
+      <h3 class="lead-h">使った人の、<br>リアルな声。</h3>
+      <div class="voices">
+        <div class="voice">
+          <div class="v-top"><span class="stars"><svg viewBox="0 0 20 20" fill="#c9a86a"><path d="M10 1.6l2.6 5.3 5.8.8-4.2 4.1 1 5.8L10 14.9 4.8 17.6l1-5.8L1.6 7.7l5.8-.8z"/></svg><svg viewBox="0 0 20 20" fill="#c9a86a"><path d="M10 1.6l2.6 5.3 5.8.8-4.2 4.1 1 5.8L10 14.9 4.8 17.6l1-5.8L1.6 7.7l5.8-.8z"/></svg><svg viewBox="0 0 20 20" fill="#c9a86a"><path d="M10 1.6l2.6 5.3 5.8.8-4.2 4.1 1 5.8L10 14.9 4.8 17.6l1-5.8L1.6 7.7l5.8-.8z"/></svg><svg viewBox="0 0 20 20" fill="#c9a86a"><path d="M10 1.6l2.6 5.3 5.8.8-4.2 4.1 1 5.8L10 14.9 4.8 17.6l1-5.8L1.6 7.7l5.8-.8z"/></svg><svg viewBox="0 0 20 20" fill="#c9a86a"><path d="M10 1.6l2.6 5.3 5.8.8-4.2 4.1 1 5.8L10 14.9 4.8 17.6l1-5.8L1.6 7.7l5.8-.8z"/></svg></span> 40代・女性</div>
+          <p>「洗い上がりの肌がつらない」というレビューを見て購入。本当に、タオルで拭いた後のつっぱりがなくなりました。ミストで顔を洗うと化粧水の入りが違います。</p>
+          <div class="v-meta">購入カラー：クロームシルバー</div>
+        </div>
+        <div class="voice">
+          <div class="v-top"><span class="stars"><svg viewBox="0 0 20 20" fill="#c9a86a"><path d="M10 1.6l2.6 5.3 5.8.8-4.2 4.1 1 5.8L10 14.9 4.8 17.6l1-5.8L1.6 7.7l5.8-.8z"/></svg><svg viewBox="0 0 20 20" fill="#c9a86a"><path d="M10 1.6l2.6 5.3 5.8.8-4.2 4.1 1 5.8L10 14.9 4.8 17.6l1-5.8L1.6 7.7l5.8-.8z"/></svg><svg viewBox="0 0 20 20" fill="#c9a86a"><path d="M10 1.6l2.6 5.3 5.8.8-4.2 4.1 1 5.8L10 14.9 4.8 17.6l1-5.8L1.6 7.7l5.8-.8z"/></svg><svg viewBox="0 0 20 20" fill="#c9a86a"><path d="M10 1.6l2.6 5.3 5.8.8-4.2 4.1 1 5.8L10 14.9 4.8 17.6l1-5.8L1.6 7.7l5.8-.8z"/></svg><svg viewBox="0 0 20 20" fill="#c9a86a"><path d="M10 1.6l2.6 5.3 5.8.8-4.2 4.1 1 5.8L10 14.9 4.8 17.6l1-5.8L1.6 7.7l5.8-.8z"/></svg></span> 30代・女性</div>
+          <p>取り付けは本当に5秒でした。うちのアパートのホースにも合って、工具なしで完了。水圧は前より強いのに、水道メーターの進みが明らかに遅いです。</p>
+          <div class="v-meta">購入カラー：マットブラック</div>
+        </div>
+        <div class="voice">
+          <div class="v-top"><span class="stars"><svg viewBox="0 0 20 20" fill="#c9a86a"><path d="M10 1.6l2.6 5.3 5.8.8-4.2 4.1 1 5.8L10 14.9 4.8 17.6l1-5.8L1.6 7.7l5.8-.8z"/></svg><svg viewBox="0 0 20 20" fill="#c9a86a"><path d="M10 1.6l2.6 5.3 5.8.8-4.2 4.1 1 5.8L10 14.9 4.8 17.6l1-5.8L1.6 7.7l5.8-.8z"/></svg><svg viewBox="0 0 20 20" fill="#c9a86a"><path d="M10 1.6l2.6 5.3 5.8.8-4.2 4.1 1 5.8L10 14.9 4.8 17.6l1-5.8L1.6 7.7l5.8-.8z"/></svg><svg viewBox="0 0 20 20" fill="#c9a86a"><path d="M10 1.6l2.6 5.3 5.8.8-4.2 4.1 1 5.8L10 14.9 4.8 17.6l1-5.8L1.6 7.7l5.8-.8z"/></svg><svg viewBox="0 0 20 20" fill="#c9a86a"><path d="M10 1.6l2.6 5.3 5.8.8-4.2 4.1 1 5.8L10 14.9 4.8 17.6l1-5.8L1.6 7.7l5.8-.8z"/></svg></span> 30代・男性</div>
+          <p>妻の希望で購入しましたが、ジェットモードが気持ちよくて自分が一番使っています。ドライヤーの時間が短くなった気がします。</p>
+          <div class="v-meta">購入カラー：シャンパンゴールド</div>
+        </div>
+      </div>
+      <p class="note">※ レビューは試作サンプル用に作成した架空のものです。</p>
+    </div>
+  </section>
+
+  <!-- 比較 -->
+  <section class="sec cream">
+    <div class="sec-in">
+      <span class="eyebrow">COMPARISON</span>
+      <h3 class="lead-h">他社シャワーヘッドとの違い</h3>
+      <div style="overflow-x:auto">
+        <table class="cmp">
+          <thead>
+            <tr><th></th><th class="hl">MELLEA</th><th>一般的なシャワー</th><th>他社の節水ヘッド</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>泡の粒径</td><td class="own">10μm以下</td><td class="no">約1,000μm</td><td class="no">約100μm</td></tr>
+            <tr><td>節水率</td><td class="own">48%</td><td>—</td><td class="no">約30%</td></tr>
+            <tr><td>モード切替</td><td class="own">3段階</td><td class="no">1〜2段階</td><td>2段階</td></tr>
+            <tr><td>取り付け</td><td class="own">工具なし・5秒</td><td>—</td><td class="no">工具が必要な場合あり</td></tr>
+            <tr><td>アダプター</td><td class="own">4種付属</td><td>—</td><td class="no">別売り</td></tr>
+            <tr><td>保証</td><td class="own">1年（レビューで2年）</td><td>—</td><td class="no">3ヶ月</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- スペック -->
+  <section class="sec" id="spec">
+    <div class="sec-in">
+      <span class="eyebrow">SPEC</span>
+      <h3 class="lead-h">商品仕様</h3>
+      <table class="spec">
+        <tr><th>品番</th><td>ML-01</td></tr>
+        <tr><th>サイズ</th><td>直径 85mm × 高さ 215mm（ヘッド部）</td></tr>
+        <tr><th>重量</th><td>約 210g</td></tr>
+        <tr><th>材質</th><td>ABS樹脂・ステンレス（クロームメッキ）</td></tr>
+        <tr><th>取付ネジ</th><td>G1/2（国内一般規格）</td></tr>
+        <tr><th>付属品</th><td>アダプター4種、交換用パッキン2枚、取扱説明書、保証書</td></tr>
+        <tr><th>カラー</th><td>クロームシルバー／マットブラック／シャンパンゴールド</td></tr>
+        <tr><th>保証</th><td>1年間（レビュー投稿で2年に延長）</td></tr>
+        <tr><th>原産国</th><td>日本企画・中国製造</td></tr>
+      </table>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="sec cream" id="faq">
+    <div class="sec-in">
+      <span class="eyebrow">FAQ</span>
+      <h3 class="lead-h">よくある質問</h3>
+      <div class="faq">
+        <details open>
+          <summary><span>Q1</span>うちのシャワーホースに付きますか？</summary>
+          <p>国内の一般規格（G1/2）のホースであれば、付属のアダプターで取り付けできます。KVK・MYM・TOTO などの一部の特殊形状にも対応アダプターを同梱しています。ご不安な場合は、現在お使いのヘッドとホースの接続部分の写真をお送りください。</p>
+        </details>
+        <details>
+          <summary><span>Q2</span>水圧は弱くなりませんか？</summary>
+          <p>散水孔を小さく・多く配置することで、水量を抑えながら手に当たる水圧は保つ設計です。ただし、もともとの給湯器の設定水圧が低いご家庭では、体感が変わる場合があります。</p>
+        </details>
+        <details>
+          <summary><span>Q3</span>マイクロバブルは目に見えますか？</summary>
+          <p>10μm以下の泡は肉眼では見えません。水が白く濁って見えることがありますが、これは微細な泡が光を散乱させているためです。</p>
+        </details>
+        <details>
+          <summary><span>Q4</span>お手入れ方法を教えてください。</summary>
+          <p>月に1度、ぬるま湯で洗い流し、乾いた布で水気を拭いてください。散水板は手で回して外せます（専用レンチ不要）。</p>
+        </details>
+        <details>
+          <summary><span>Q5</span>ギフト包装はできますか？</summary>
+          <p>カート画面の「ギフト設定」から、包装・のし・メッセージカードをお選びいただけます（無料）。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- 安心 -->
+  <section class="sec ink">
+    <div class="sec-in">
+      <span class="eyebrow">ASSURANCE</span>
+      <h3 class="lead-h">買ってからも、<br>安心していただくために。</h3>
+      <div class="trust">
+        <div><b>30日間の返品保証</b><span>お肌に合わない、水圧が合わない。そんなときは、ご使用後でも30日以内であれば返品をお受けします。</span></div>
+        <div><b>1年間の製品保証</b><span>初期不良・破損は交換対応。レビュー投稿で保証期間を2年に延長します。</span></div>
+        <div><b>日本人スタッフのサポート</b><span>取り付け方法やお手入れのご質問に、平日10時〜17時に国内スタッフが回答します。</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 最終CTA -->
+  <section class="final">
+    <h3>毎日の15分を、<br>ホームケアの15分に。</h3>
+    <p>送料無料／13時までのご注文で当日出荷</p>
+    <p class="price"><b>5,980</b><span>円（税込）</span></p>
+    <a class="btn-buy" href="#buy">購入に進む</a>
+    <p class="note">このページは「楽天市場の商品ページ・LP制作」の提案用に制作した試作サンプルです。掲載している商品・ショップ・価格・レビュー・数値はすべて架空のもので、実在の商品ではありません。画像はフリー素材（Pexels）を使用しています。</p>
+  </section>
+</div>
+
+<div class="sp-cta">
+  <div class="bv"><b>5,980円</b><span>税込・送料無料</span></div>
+  <a class="btn-buy" href="#buy">購入に進む</a>
+</div>
+
+</body>
+</html>

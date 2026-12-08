@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>商品画像・バナーセット 6サイズ｜楽天ショップ向けサンプル｜Juna</title>
+<meta name="description" content="楽天ショップ向けの商品画像・セールバナー・広告バナーのサンプル。実寸6サイズをPNGで書き出しています。">
+<link rel="stylesheet" href="assets/site.css">
+<style>
+body{background:#f6f2ea}
+.wrap{width:min(1120px,calc(100% - 44px));margin:0 auto}
+.topbar{border-bottom:1px solid rgba(27,24,21,.12)}
+.topbar-in{display:flex;align-items:center;justify-content:space-between;gap:16px;height:68px}
+.brand{display:flex;align-items:baseline;gap:9px}
+.brand b{font-size:14px;letter-spacing:.16em;font-weight:700}
+.brand i{font-style:normal;font-size:9px;letter-spacing:.22em;color:#8d8579}
+.topbar nav{display:flex;gap:22px;font-size:11.5px;color:#5d564c}
+.topbar nav a:hover{color:#14555c}
+
+.hero{padding:clamp(36px,5vw,70px) 0 clamp(24px,3vw,40px)}
+.hero .eyebrow{color:#14555c}
+.hero h1{font-size:clamp(24px,3.6vw,40px);line-height:1.5;margin-top:16px;letter-spacing:.01em}
+.hero h1 em{font-style:normal;color:#14555c}
+.hero p{margin-top:18px;font-size:12.5px;line-height:2.1;color:#5d564c;max-width:44em}
+.hero .meta{display:flex;flex-wrap:wrap;gap:14px;margin-top:22px;font-size:10.5px;letter-spacing:.08em;color:#8d8579}
+.hero .meta a{color:#14555c;text-decoration:underline}
+
+.rows{border-top:1px solid rgba(27,24,21,.14);padding-bottom:clamp(30px,5vw,60px)}
+.row{display:grid;grid-template-columns:200px 1fr;gap:clamp(16px,3vw,44px);padding:clamp(24px,3.4vw,44px) 0;border-bottom:1px solid rgba(27,24,21,.1);align-items:start}
+.row:last-child{border-bottom:0}
+.info .no{font-size:9.5px;letter-spacing:.22em;color:#a29a8e;font-weight:700}
+.info h2{font-size:15px;line-height:1.6;margin-top:8px;letter-spacing:.02em}
+.info .size{display:inline-block;margin-top:10px;font-size:10px;letter-spacing:.08em;color:#5d564c;border:1px solid #ded6c9;background:#fff;padding:3px 8px;border-radius:2px;font-feature-settings:"pnum" 1}
+.info p{font-size:11px;line-height:1.95;color:#7a7266;margin-top:12px}
+.prev{background:#fff;border:1px solid rgba(27,24,21,.1);border-radius:5px;padding:clamp(10px,2vw,22px);display:flex;justify-content:center;overflow:hidden}
+.prev img{width:100%;height:auto;box-shadow:0 8px 24px rgba(27,24,21,.1);display:block}
+.prev.w700 img{max-width:700px}
+.prev.w400 img{max-width:400px}
+.prev.w970 img{max-width:970px}
+.prev.w728 img{max-width:728px}
+.prev.w300 img{max-width:300px}
+.prev.w1200 img{max-width:1200px}
+@media(max-width:760px){.prev.w400 img,.prev.w300 img{max-width:100%}}
+
+.tips{border-top:1px solid rgba(27,24,21,.14);padding:clamp(34px,5vw,64px) 0 clamp(40px,6vw,80px)}
+.tips h2{font-size:clamp(19px,2.4vw,26px);margin-top:12px;line-height:1.6}
+.tip-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(14px,2.4vw,26px);margin-top:26px}
+.tip{background:#fff;border:1px solid rgba(27,24,21,.1);border-radius:5px;padding:clamp(16px,2.2vw,24px)}
+.tip b{display:block;font-size:12.5px;letter-spacing:.03em;line-height:1.6}
+.tip p{font-size:11px;line-height:1.95;color:#5d564c;margin-top:8px}
+.tip p span{color:#14555c;font-weight:700}
+
+.foot{border-top:1px solid rgba(27,24,21,.12);padding:26px 0 42px;font-size:10px;line-height:1.9;color:#8d8579}
+.foot a{text-decoration:underline}
+
+@media(max-width:760px){
+  .row{grid-template-columns:1fr;gap:14px}
+  .tip-grid{grid-template-columns:1fr}
+  .topbar nav{display:none}
+}
+@media(max-width:420px){
+  .wrap{width:calc(100% - 26px)}
+  .prev{padding:8px}
+}
+</style>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="wrap topbar-in">
+    <a class="brand" href="index.html"><b>JUNA</b><i>WEB DESIGN</i></a>
+    <nav>
+      <a href="index.html">サンプル一覧</a>
+      <a href="lp-shower.html">商品ページLP</a>
+    </nav>
+  </div>
+</div>
+
+<header class="hero wrap">
+  <span class="eyebrow">SAMPLE 02 / BANNER SET</span>
+  <h1>商品画像・バナー、<em>実寸6サイズ</em></h1>
+  <p>同じ商品・同じ写真でも、サイズと見る距離によって必要な情報は変わります。商品画像は「商品そのもの」を、バナーは「一番強い1つの理由」を主役に。文字量をサイズごとに組み直し、実寸で書き出しました。</p>
+  <p class="meta"><a href="lp-shower.html">← 商品ページLPを見る</a>　／　PNG書き出し（実寸）</p>
+</header>
+
+<main class="wrap rows">
+
+  <div class="row">
+    <div class="info">
+      <span class="no">01</span>
+      <h2>商品メイン画像</h2>
+      <span class="size">700 × 700 px</span>
+      <p>楽天の商品一覧で、小さいサムネイルでも「何の商品か」が分かることを優先。上部に実績と送料、下部に価格を置き、クリック前の判断材料を1枚にまとめました。</p>
+    </div>
+    <div class="prev w700"><img src="assets/banners/item-700x700.png" alt="商品メイン画像 700×700"></div>
+  </div>
+
+  <div class="row">
+    <div class="info">
+      <span class="no">02</span>
+      <h2>商品画像（一覧用）</h2>
+      <span class="size">400 × 400 px</span>
+      <p>検索結果や関連商品で並ぶサイズ。文字は2行までに絞り、価格と評価だけを残しました。縮小しても読める太さに調整しています。</p>
+    </div>
+    <div class="prev w400"><img src="assets/banners/item-400x400.png" alt="商品画像 400×400"></div>
+  </div>
+
+  <div class="row">
+    <div class="info">
+      <span class="no">03</span>
+      <h2>ショップトップ バナー</h2>
+      <span class="size">970 × 500 px</span>
+      <p>商品の一番の理由（うるおい）と、3つの数字をセットで見せるメインバナー。写真は右、コピーは左に固定し、画像を差し替えても崩れない型にしています。</p>
+    </div>
+    <div class="prev w970"><img src="assets/banners/shop-970x500.png" alt="ショップトップバナー 970×500"></div>
+  </div>
+
+  <div class="row">
+    <div class="info">
+      <span class="no">04</span>
+      <h2>セール帯</h2>
+      <span class="size">728 × 90 px</span>
+      <p>ヘッダー下やカテゴリ上部に置く細い帯。1行で読み切れる長さにコピーを削り、左に商品、右に価格と実績を配置しました。</p>
+    </div>
+    <div class="prev w728"><img src="assets/banners/banner-728x90.png" alt="セール帯 728×90"></div>
+  </div>
+
+  <div class="row">
+    <div class="info">
+      <span class="no">05</span>
+      <h2>レコメンド枠</h2>
+      <span class="size">300 × 250 px</span>
+      <p>記事下やサイドに置く小さな枠。ディスカウント率を右上に大きく置き、価格は左下。視線の流れ（右上→左下）に沿わせています。</p>
+    </div>
+    <div class="prev w300"><img src="assets/banners/banner-300x250.png" alt="レコメンド枠 300×250"></div>
+  </div>
+
+  <div class="row">
+    <div class="info">
+      <span class="no">06</span>
+      <h2>広告・SNS用</h2>
+      <span class="size">1200 × 628 px</span>
+      <p>Meta広告・ディスプレイ広告の横長サイズ。文字は画像の32%以内に抑え、コピーは「うるおいを、洗う。」の一言に集約しました。</p>
+    </div>
+    <div class="prev w1200"><img src="assets/banners/ad-1200x628.png" alt="広告バナー 1200×628"></div>
+  </div>
+</main>
+
+<section class="tips">
+  <div class="wrap">
+    <span class="eyebrow">POINTS</span>
+    <h2>バナーで意識していること</h2>
+    <div class="tip-grid">
+      <div class="tip">
+        <b>1枚に1メッセージ</b>
+        <p>サイズが小さいほど、詰め込むほど読まれません。<span>サイズごとに主役を1つ</span>決めて、他は削る判断をします。</p>
+      </div>
+      <div class="tip">
+        <b>数字は根拠と一緒に</b>
+        <p>「48%」「5秒」は強い言葉ですが、<span>注記できない数字は使いません</span>。商品ページ側に計算条件を明記しています。</p>
+      </div>
+      <div class="tip">
+        <b>差し替えられる型で作る</b>
+        <p>商品や写真が変わっても崩れないよう、<span>写真枠・コピー枠・価格枠を固定</span>した型で制作。量産時の工数も減ります。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="foot">
+  <div class="wrap">
+    <p>※ 本サイトは提案用の試作サンプルです。商品・ショップ名・価格・数値はすべて架空のものです。画像は Pexels のフリー素材を使用しています。</p>
+    <p><a href="index.html">サンプル一覧に戻る</a>　／　<a href="lp-shower.html">商品ページLP</a>　／　© 2026 Juna</p>
+  </div>
+</footer>
+
+</body>
+</html>
