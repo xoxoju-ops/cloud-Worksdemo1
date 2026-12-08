@@ -1,0 +1,4 @@
+_shots/
+_src/
+*.py
+_src*.html
